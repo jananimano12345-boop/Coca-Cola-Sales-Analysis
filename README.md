@@ -72,7 +72,6 @@ Stakeholders: sales, pricing and supply-planning teams. The analysis supports de
 ├── README.md
 ├── data/Coca-Cola_Sales_Analysis.xlsx
 ├── docs/
-│   ├── Video_Presentation_Script.pdf
 │   └── Dashboard_Build_Steps.docx
 └── screenshots/   (add dashboard.png and dashboard_west.png)
 ```
