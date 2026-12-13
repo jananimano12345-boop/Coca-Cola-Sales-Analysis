@@ -3,8 +3,8 @@
 DA-201 Mini Project 1. An end-to-end Excel analysis of Coca-Cola beverage sales across American retailers and regions in 2021: data cleaning, formulas, PivotTables, an interactive dashboard with slicers, and written business insights.
 
 ## Dashboard preview
-![Dashboard](screenshots/dashboard.png)
-![Dashboard – West region selected](screenshots/dashboard_west.png)
+![Dashboard](dashboard.png)
+![Dashboard – West region selected](dashboard_west.png)
 
 ---
 
@@ -73,7 +73,7 @@ Stakeholders: sales, pricing and supply-planning teams. The analysis supports de
 ├── data/Coca-Cola_Sales_Analysis.xlsx
 ├── docs/
 │   └── Dashboard_Build_Steps.docx
-└── (add dashboard.png and dashboard_west.png)
+└── screenshots/(add dashboard.png and dashboard_west.png)
 ```
 
 ## How to use
