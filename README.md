@@ -73,7 +73,7 @@ Stakeholders: sales, pricing and supply-planning teams. The analysis supports de
 ├── data/Coca-Cola_Sales_Analysis.xlsx
 ├── docs/
 │   └── Dashboard_Build_Steps.docx
-└── screenshots/   (add dashboard.png and dashboard_west.png)
+└── (add dashboard.png and dashboard_west.png)
 ```
 
 ## How to use
